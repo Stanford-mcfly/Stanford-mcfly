@@ -43,11 +43,13 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1365 | 1195 | 955 |
+| Current | 1365 | 1179 | 955 |
 | Best | 1431 | 1382 | 971 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| seif0504 | **vijay_kg** | timeout ❌ | 8/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/1p1P2pk/2p3qp/p7/1n3b2/1B6/PP3PPP/3R2K1 b - - 0 31">Link</a> | Blitz |
+| utkarshh_0710 | **vijay_kg** | resigned ❌ | 8/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/k2K4/8/7Q/6PP/p7/8/8 b - - 1 57">Link</a> | Blitz |
 | **vijay_kg** | Gabiruleide | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/5pbp/R5p1/2pP4/8/2nn4/1rP2PPP/2Q2R1K b - - 1 27">Link</a> | Blitz |
 | **vijay_kg** | ferranep | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=b5B1/p1kp3p/1p3Pp1/2p5/8/8/PPP2PPP/6K1 b - - 1 21">Link</a> | Blitz |
 | checklister | **vijay_kg** | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/PRP2pp1/4p2p/4k3/rP6/5P1P/5KP1/8 b - - 0 49">Link</a> | Blitz |
@@ -56,7 +58,5 @@
 | **vijay_kg** | qpshadow | timeout ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2k1r/1p2npb1/p4q2/6N1/2Q3pP/3p4/PPPN1PP1/2KR3R w - - 0 18">Link</a> | Blitz |
 | **vijay_kg** | mauromontello | timeout ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p2r1k1p/6p1/5p2/5r2/2K5/P4P1P/1R3R2 w - - 0 34">Link</a> | Blitz |
 | Dim_Son | **vijay_kg** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/p4ppk/1p4rp/8/1P1Q4/P3P2P/5Pq1/3R2K1 w - - 0 33">Link</a> | Blitz |
-| **vijay_kg** | sdajklsdfa | resigned ❌ | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/4pk2/3p1pp1/1K1P4/8/8/8 w - g6 0 42">Link</a> | Blitz |
-| skyrecon | **vijay_kg** | resigned ❌ | 6/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/7p/4Qkp1/8/3N4/1P2P3/5P1P/7K b - - 0 42">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
