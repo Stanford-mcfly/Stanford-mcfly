@@ -43,11 +43,13 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1365 | 1179 | 955 |
+| Current | 1365 | 1195 | 955 |
 | Best | 1431 | 1382 | 971 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **vijay_kg** | 1f_ly1 | win 🥇 | 10/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1rr5/4R2p/1Q4p1/1Pp1kp2/2PpP3/4q3/6PP/5R1K b - - 2 36">Link</a> | Blitz |
+| Avi_Hintze | **vijay_kg** | win 🥇 | 10/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqk1nr/pp1p1ppp/2n1p3/8/1bP5/2Q2N2/PP2PPPP/RNB1KB1R w KQkq - 3 6">Link</a> | Blitz |
 | seif0504 | **vijay_kg** | timeout ❌ | 8/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/1p1P2pk/2p3qp/p7/1n3b2/1B6/PP3PPP/3R2K1 b - - 0 31">Link</a> | Blitz |
 | utkarshh_0710 | **vijay_kg** | resigned ❌ | 8/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/k2K4/8/7Q/6PP/p7/8/8 b - - 1 57">Link</a> | Blitz |
 | **vijay_kg** | Gabiruleide | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/5pbp/R5p1/2pP4/8/2nn4/1rP2PPP/2Q2R1K b - - 1 27">Link</a> | Blitz |
@@ -56,7 +58,5 @@
 | mazinqq | **vijay_kg** | checkmated ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnbq1rk1/pp3ppQ/2p1p3/6b1/2BP4/8/PPP2PP1/R1B1K2R b KQ - 1 12">Link</a> | Blitz |
 | **vijay_kg** | Andres_Formacion_2019 | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r1k/pp4pp/8/3Q1p2/3B4/8/PPq3PP/R6K b - - 0 27">Link</a> | Blitz |
 | **vijay_kg** | qpshadow | timeout ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2k1r/1p2npb1/p4q2/6N1/2Q3pP/3p4/PPPN1PP1/2KR3R w - - 0 18">Link</a> | Blitz |
-| **vijay_kg** | mauromontello | timeout ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p2r1k1p/6p1/5p2/5r2/2K5/P4P1P/1R3R2 w - - 0 34">Link</a> | Blitz |
-| Dim_Son | **vijay_kg** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/p4ppk/1p4rp/8/1P1Q4/P3P2P/5Pq1/3R2K1 w - - 0 33">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
