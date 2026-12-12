@@ -43,20 +43,20 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1365 | 1195 | 955 |
+| Current | 1365 | 1271 | 856 |
 | Best | 1431 | 1382 | 971 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **vijay_kg** | 1f_ly1 | win 🥇 | 10/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1rr5/4R2p/1Q4p1/1Pp1kp2/2PpP3/4q3/6PP/5R1K b - - 2 36">Link</a> | Blitz |
-| Avi_Hintze | **vijay_kg** | win 🥇 | 10/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqk1nr/pp1p1ppp/2n1p3/8/1bP5/2Q2N2/PP2PPPP/RNB1KB1R w KQkq - 3 6">Link</a> | Blitz |
-| seif0504 | **vijay_kg** | timeout ❌ | 8/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/1p1P2pk/2p3qp/p7/1n3b2/1B6/PP3PPP/3R2K1 b - - 0 31">Link</a> | Blitz |
-| utkarshh_0710 | **vijay_kg** | resigned ❌ | 8/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/k2K4/8/7Q/6PP/p7/8/8 b - - 1 57">Link</a> | Blitz |
-| **vijay_kg** | Gabiruleide | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/5pbp/R5p1/2pP4/8/2nn4/1rP2PPP/2Q2R1K b - - 1 27">Link</a> | Blitz |
-| **vijay_kg** | ferranep | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=b5B1/p1kp3p/1p3Pp1/2p5/8/8/PPP2PPP/6K1 b - - 1 21">Link</a> | Blitz |
-| checklister | **vijay_kg** | resigned ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/PRP2pp1/4p2p/4k3/rP6/5P1P/5KP1/8 b - - 0 49">Link</a> | Blitz |
-| mazinqq | **vijay_kg** | checkmated ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnbq1rk1/pp3ppQ/2p1p3/6b1/2BP4/8/PPP2PP1/R1B1K2R b KQ - 1 12">Link</a> | Blitz |
-| **vijay_kg** | Andres_Formacion_2019 | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r1k/pp4pp/8/3Q1p2/3B4/8/PPq3PP/R6K b - - 0 27">Link</a> | Blitz |
-| **vijay_kg** | qpshadow | timeout ❌ | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b2k1r/1p2npb1/p4q2/6N1/2Q3pP/3p4/PPPN1PP1/2KR3R w - - 0 18">Link</a> | Blitz |
+| **vijay_kg** | omaralsolband | timeout ❌ | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pp3pkp/2p1p1p1/4P3/1P1r4/P6P/2r5/6RK w - - 0 31">Link</a> | Blitz |
+| sarrar90 | **vijay_kg** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/pp6/6p1/4n1P1/2p1Pp2/2P5/PBP1q1P1/3b1K2 w - - 3 25">Link</a> | Blitz |
+| mohd9090 | **vijay_kg** | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7Q/8/8/6p1/4p1P1/3k4/3pp3/3K4 w - - 0 71">Link</a> | Blitz |
+| **vijay_kg** | ShubhamAgarwal13 | win 🥇 | 12/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rkr/1p2p2p/2p1Q3/p2p2P1/3P4/2N5/PPP5/1K1R3R b - - 0 26">Link</a> | Blitz |
+| 2po104 | **vijay_kg** | resigned ❌ | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r2k1/3P1pp1/7p/5Q2/2P2P2/7N/Pr4PP/R2R3K b - - 0 34">Link</a> | Blitz |
+| **vijay_kg** | 2po104 | win 🥇 | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r4/3k1ppp/8/2Q5/2P5/2q5/P3R1PP/3R2K1 b - - 4 31">Link</a> | Blitz |
+| 2po104 | **vijay_kg** | win 🥇 | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k4r1/pp1b4/n1p1p3/3pP3/PP1P1b2/2P5/2N2BPq/R4QK1 w - - 1 28">Link</a> | Blitz |
+| **vijay_kg** | 2po104 | win 🥇 | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5k2/1R3Ppp/3p4/8/4r3/2P5/2NK4/8 b - - 0 41">Link</a> | Blitz |
+| 2po104 | **vijay_kg** | timeout ❌ | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r4/5pk1/Q3bq2/2Pp4/3P4/N1P3P1/P6P/4RRK1 b - - 0 34">Link</a> | Blitz |
+| **vijay_kg** | 2po104 | win 🥇 | 11/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=k4b2/5B2/pQ5p/2p3p1/P7/6Q1/1P1n2PP/4R1K1 b - - 0 38">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
