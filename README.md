@@ -48,6 +48,8 @@
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **vijay_kg** | MR_Youssef0 | resigned ❌ | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr4/2p5/p1q2p2/4p2p/6p1/3r2P1/1Q1NnP1P/2R3K1 w - - 0 33">Link</a> | Blitz |
+| tamilgtv | **vijay_kg** | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/3nbppp/pp2p3/2p1P3/2P2P2/2N1B2q/PP2QP2/R5RK w - - 0 22">Link</a> | Blitz |
 | Maximilian8902 | **vijay_kg** | checkmated ❌ | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6kr/6R1/4N1pp/p2pP3/3P4/q4N2/5PPP/2rR2K1 b - - 2 30">Link</a> | Blitz |
 | buuuuuuuuthytfev | **vijay_kg** | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q1k2/1b1n2bp/2p1Rnp1/pp4B1/3P4/PBP5/1P3PPP/R2Q2K1 w - - 3 18">Link</a> | Blitz |
 | **vijay_kg** | Jo50anan | timeout ❌ | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1rk1/8/p2Qp1pq/1p3b2/8/2P3R1/PP3PP1/6K1 w - - 4 33">Link</a> | Blitz |
@@ -56,7 +58,5 @@
 | **vijay_kg** | Gvarf | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5k2/pp2q1pp/2p1p3/4Q3/3P4/2P3PP/PP6/6K1 b - - 0 29">Link</a> | Blitz |
 | lucasbiluron | **vijay_kg** | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2q1r1k1/7p/4r1p1/2N1Qp2/8/7P/6P1/2R3K1 w - - 0 44">Link</a> | Blitz |
 | **vijay_kg** | Benabdelafou | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b5/p5pk/2p5/4pp1Q/2B5/8/PqP2PP1/R4RK1 b - - 2 21">Link</a> | Blitz |
-| **vijay_kg** | Killernala | timeout ❌ | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/4b3/8/8/p1K4p/7P/1k6 w - - 2 74">Link</a> | Blitz |
-| IbrahimAl_amry | **vijay_kg** | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3q2k1/5rbp/p2p1np1/2pP4/2P2P1P/P2B2B1/1P3P2/6K1 w - - 0 30">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
